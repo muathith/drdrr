@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>الدرعية | موسم قلب الدفء</title>
+    <meta
+      name="description"
+      content="موسم قلب الدفء في الدرعية – تجربة ثقافية دافئة مستوحاة من الأرض والتراث."
+    />
+
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Almarai:wght@300;400;700;800&display=swap');
+      * {
+        font-family: 'Almarai', sans-serif;
+      }
+      :root {
+        --brown-dark: #2b1e17;
+        --brown-main: #4a3326;
+        --brown-soft: #7a4f34;
+        --camel: #b07a4a;
+        --sand: #e6d3b1;
+        --gold-soft: #c9a45c;
+        --text-light: #f7f4ef;
+        --text-muted: #cfc6bc;
+        --btn-bg: #9b5e2e;
+        --btn-hover: #7c4522;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        font-family: 'Segoe UI', Tahoma, Arial, sans-serif;
+        background: var(--brown-dark);
+        color: var(--text-light);
+      }
+
+      /* HERO */
+      .hero {
+        min-height: 100vh;
+        background: linear-gradient(
+            rgba(43, 30, 23, 0.7),
+            rgba(43, 30, 23, 0.9)
+          ),
+          url('hero.jpg') center/cover no-repeat;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        padding: 30px;
+      }
+
+      .hero-content {
+        min-width: 300px;
+      }
+
+      .badge {
+        display: inline-block;
+        background: rgba(201, 164, 92, 0.15);
+        color: var(--gold-soft);
+        padding: 6px 16px;
+        border-radius: 20px;
+        font-size: 13px;
+        margin-bottom: 20px;
+      }
+
+      .hero h1 {
+        font-size: 44px;
+        margin: 10px 0;
+      }
+
+      .hero p {
+        color: var(--text-muted);
+        font-size: 17px;
+        line-height: 1.8;
+        margin-bottom: 30px;
+      }
+
+      .button {
+        display: inline-block;
+        background: linear-gradient(135deg, var(--btn-bg), var(--camel));
+        color: #fff;
+        padding: 15px 38px;
+        border-radius: 12px;
+        text-decoration: none;
+        font-size: 16px;
+        transition: all 0.3s ease;
+      }
+
+      .button:hover {
+        background: linear-gradient(
+          135deg,
+          var(--btn-hover),
+          var(--brown-soft)
+        );
+        transform: translateY(-2px);
+      }
+
+      /* SECTIONS */
+      .section {
+        padding: 70px 20px;
+      }
+
+      .section.dark {
+        background: var(--brown-main);
+      }
+
+      .container {
+        max-width: 900px;
+        margin: auto;
+      }
+
+      .section h2 {
+        text-align: center;
+        color: var(--sand);
+        margin-bottom: 20px;
+      }
+
+      .section p {
+        color: var(--text-muted);
+        font-size: 15px;
+        line-height: 1.9;
+      }
+
+      /* LINKS */
+      .links a {
+        display: block;
+        background: rgba(255, 255, 255, 0.04);
+        border: 1px solid rgba(255, 255, 255, 0.08);
+        padding: 14px;
+        margin: 10px 0;
+        border-radius: 10px;
+        text-decoration: none;
+        color: var(--text-light);
+        transition: 0.3s;
+      }
+
+      .links a:hover {
+        background: rgba(176, 122, 74, 0.15);
+        border-color: var(--camel);
+      }
+
+      /* FOOTER */
+      footer {
+        background: #1e140f;
+        text-align: center;
+        padding: 25px;
+        font-size: 12px;
+        color: var(--text-muted);
+      }
+    </style>
+  </head>
+
+  <body>
+    <!-- LINKS -->
+    <section class="hero">
+      <div class="hero-content">
+        <div class="badge">✨ فعاليات الدرعية</div>
+
+        <h2>الروابط</h2>
+        <div class="links">
+          <a href="#">الدرعية</a>
+          <a href="#">مطل الجبيري</a>
+          <a href="#">التواصل والدعم</a>
+        </div>
+      </div>
+    </section>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-content">
+        <div class="badge">✨ فعاليات الدرعية</div>
+        <h1>موسم قلب الدفء</h1>
+        <p>
+          تجربة ثقافية دافئة مستوحاة من الأرض، الحرفة، والذاكرة.<br />
+          من 20 نوفمبر إلى 28 فبراير
+        </p>
+        <a href="#" class="button">الدرعية</a>
+      </div>
+    </section>
+
+    <!-- TERMS -->
+    <section class="section dark">
+      <div class="container">
+        <h2>الشروط والأحكام</h2>
+        <p>
+          باستخدامك لهذه الصفحة، فإنك توافق على الالتزام بالشروط التالية:
+          <br /><br />
+          • جميع المعلومات المعروضة لأغراض تعريفية فقط.<br />
+          • يمنع استخدام المحتوى أو الروابط لأي أغراض غير نظامية.<br />
+          • تحتفظ الجهة المالكة بحق التعديل أو الإيقاف دون إشعار مسبق.<br />
+          • لا تتحمل الجهة أي مسؤولية عن محتوى المواقع الخارجية.
+        </p>
+      </div>
+    </section>
+
+    <!-- PRIVACY -->
+    <section class="section">
+      <div class="container">
+        <h2>سياسة الخصوصية</h2>
+        <p>
+          نلتزم بحماية خصوصية المستخدم:
+          <br /><br />
+          • لا يتم جمع بيانات شخصية حساسة دون موافقة صريحة.<br />
+          • قد يتم جمع بيانات تقنية غير شخصية لتحسين التجربة فقط.<br />
+          • لا يتم بيع أو مشاركة البيانات مع أطراف غير مصرح لها.<br />
+          • عند زيارة روابط خارجية تطبق سياسات الخصوصية الخاصة بها.
+        </p>
+      </div>
+    </section>
+
+    <footer>© 2026 الدرعية – جميع الحقوق محفوظة</footer>
+  </body>
+</html>
